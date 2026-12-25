@@ -2,7 +2,7 @@
 
 > **DEPRECATED**
 >
-> This repository is deprecated. All current development has moved to the main [u-bmc/u-bmc](https://github.com/u-bmc/u-bmc) repository.
+> This repository is deprecated and u-bmc is no longer maintained. Its spiritual successor is [Cairn](https://github.com/kyanitecomputer/cairn).
 
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
